@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinCast Privacy Policy</title>
+  <style>
+    :root {
+      --ocean-950: #082f49;
+      --ocean-900: #0c4a6e;
+      --ocean-700: #0369a1;
+      --ocean-50: #f0f9ff;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-500: #64748b;
+      --slate-200: #e2e8f0;
+      --slate-50: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--slate-50);
+      color: var(--slate-700);
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(135deg, var(--ocean-950), var(--ocean-900), var(--ocean-700));
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.88;
+      font-size: 14px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      margin-top: 18px;
+      background: rgba(255,255,255,0.14);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-switch button, .lang-switch a {
+      border: 0;
+      background: transparent;
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 600;
+    }
+    .lang-switch button.active, .lang-switch a.active {
+      background: #fff;
+      color: var(--ocean-900);
+    }
+    main {
+      max-width: 820px;
+      margin: -20px auto 48px;
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 30px rgba(8, 47, 73, 0.06);
+    }
+    h2 {
+      color: var(--ocean-900);
+      font-size: 19px;
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    h2:first-of-type { margin-top: 8px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta {
+      background: var(--ocean-50);
+      border: 1px solid #bae6fd;
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .placeholder {
+      background: #fffbeb;
+      border: 1px dashed #d97706;
+      color: #92400e;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--slate-500);
+      font-size: 13px;
+      padding-bottom: 36px;
+    }
+    a { color: var(--ocean-700); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--slate-200);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--ocean-50);
+      color: var(--ocean-900);
+    }
+    @media (max-width: 600px) {
+      main { margin: 0 12px 32px; padding: 22px 18px; }
+      header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FinCast Privacy Policy</h1>
+    <p>Package ID: com.fishingai.fishingai_app</p>
+    <div class="lang-switch" aria-label="Language switch">
+      <a href="privacy_policy.html">简体中文</a>
+      <a class="active" href="privacy_policy_en.html">English</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="content-en">
+<div class="meta">
+        <strong>Effective Date:</strong> December 24, 2026<br/>
+        <strong>Developer / Operator:</strong> <strong>silun chen</strong><br/>
+        <strong>Contact Email:</strong> <strong>gary.w.white0220@gmail.com</strong>
+      </div>
+
+      <p>Thank you for using <strong>FinCast</strong> ("the App"). We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains what data we collect, how we use and protect it, and your rights when using the FinCast Android, Web, and iOS apps and backend APIs.</p>
+
+      <h2>1. Information We Collect &amp; How We Use It</h2>
+      <table>
+        <thead>
+          <tr><th>Data Type</th><th>Required?</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account Info</strong> (username, email address, bcrypt password hash)</td>
+            <td>Only when signing up / signing in</td>
+            <td>Account authentication and syncing your saved spots, catch logs, and rig guides. Passwords are stored strictly as salted bcrypt hashes; plaintext passwords are never stored.</td>
+          </tr>
+          <tr>
+            <td><strong>Location Data</strong> (approximate/precise coordinates, foreground only)</td>
+            <td>Optional</td>
+            <td>Used solely when you tap "Current Location" to fetch local weather, wave, current, and tide forecasts. <strong>We do not track your location in the background.</strong></td>
+          </tr>
+          <tr>
+            <td><strong>User-Generated Content</strong> (saved spots, catch logs, rig guides, ratings, uploaded rig photos)</td>
+            <td>Optional</td>
+            <td>Stored only when you voluntarily submit them to provide spot management, catch history, and rig sharing. You can mark spots and rigs as Private or Public.</td>
+          </tr>
+          <tr>
+            <td><strong>Forecast History &amp; Offline Cache</strong></td>
+            <td>Automatic (core feature)</td>
+            <td>Supports recent forecast lookups and offline viewing. Offline caches are stored locally on your device (SharedPreferences) and can be cleared anytime under Profile → Offline Mode.</td>
+          </tr>
+          <tr>
+            <td><strong>Subscription &amp; Purchase History</strong> (purchase token, subscription status, renewal/expiration details, app user identifier)</td>
+            <td>Optional (only when purchasing or restoring a subscription)</td>
+            <td>Processed by Google Play Billing and RevenueCat to validate premium entitlements, restore purchases, synchronize subscription status, and manage subscriptions. Not used for advertising or cross-app tracking. We never receive or store your card number.</td>
+          </tr>
+          <tr>
+            <td><strong>Security Logs</strong> (client IP &amp; failed login counter)</td>
+            <td>Automatic (security)</td>
+            <td>Temporarily held in server memory to prevent brute-force login attacks (5 consecutive failures within 15 minutes trigger a 15-minute cooldown). Not used for advertising or tracking.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Information We Do Not Collect</h2>
+      <ul>
+        <li>No third-party advertising SDKs. We do not sell or share personal data with ad brokers.</li>
+        <li>No access to contacts, SMS, call logs, microphone, advertising ID (AAID), or payment instrument details such as card numbers. Subscription purchase records are processed by Google Play and RevenueCat only as described above.</li>
+        <li>Guest Mode allows viewing forecasts and public spots without creating an account.</li>
+      </ul>
+
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>Internet (INTERNET)</strong>: Connects to FinCast APIs, weather/tide data providers, map tiles, and image uploads.</li>
+        <li><strong>Location (Optional)</strong>: Requested only once in the foreground when you tap "Current Location". Declining still lets you use search and the map picker normally.</li>
+        <li><strong>Files / Photos (Optional)</strong>: Triggered via the system picker only when you choose to import a JSON spot backup or upload rig guide photos.</li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <p>To deliver accurate marine weather and maps, only anonymous coordinates or place search queries (never your username or email) are sent to:</p>
+      <ul>
+        <li><strong>Weather &amp; Marine Providers</strong>: Open-Meteo, ECMWF, QWeather, Tomorrow.io, and Stormglass (proxied via FinCast servers).</li>
+        <li><strong>Maps</strong>: OpenStreetMap map tiles when you open the map picker.</li>
+        <li><strong>ChatGPT / DeepSeek AI (User-initiated external link)</strong>: Tapping the AI recommendation button opens ChatGPT (English) or DeepSeek (Chinese) externally with a weather prompt for your selected spot; the corresponding AI provider's privacy policy applies there.</li>
+        <li><strong>Payment &amp; Subscription Services</strong>: Google Play Billing and RevenueCat, only when you purchase, restore, or manage a subscription, to validate entitlements, restore purchases, and synchronize subscription status using purchase records, subscription status, and app user identifiers.</li>
+      </ul>
+
+      <h2>5. Security &amp; Encryption</h2>
+      <ul>
+        <li>All API communication is encrypted in transit using <strong>HTTPS (TLS)</strong>.</li>
+        <li>Authentication uses JWT Bearer tokens; passwords are hashed with bcrypt.</li>
+        <li>Strict separation is enforced between private and public user content.</li>
+      </ul>
+
+      <h2>6. Data Retention &amp; Account Deletion</h2>
+      <p>We retain your account data while your account remains active. You may delete individual spots, catch logs, or rig guides directly inside the App, and clear local offline caches in Profile → Offline Mode.</p>
+      <p>To permanently delete your account and all associated data, go to Profile → Delete Account in the App and confirm with your current password (effective immediately), or visit our <a href="account_deletion_en.html">Account &amp; Data Deletion page</a> / email <strong>gary.w.white0220@gmail.com</strong>. Manual requests are completed within 15 business days after identity verification.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>FinCast is intended for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has submitted data so we can remove it promptly.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time and revise the Effective Date above. Material changes will be highlighted in the App or on the store listing.</p>
+
+      <h2>9. Contact Us</h2>
+      <ul>
+        <li>Developer / Operator: <strong>silun chen</strong></li>
+        <li>Email: <strong>gary.w.white0220@gmail.com</strong></li>
+        <li>Website: <a href="https://fishingapp.apphaodian.com/" target="_blank" rel="noopener">https://fishingapp.apphaodian.com/</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 FinCast. All rights reserved. ·
+    <a href="privacy_policy_en.html">Privacy Policy</a> ·
+    <a href="account_deletion_en.html">Account &amp; Data Deletion</a> ·
+    <a href="privacy_policy.html">中文版</a>
+  </footer>
+</body>
+</html>
