@@ -5,104 +5,206 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FinCast 账号与数据删除 | Account &amp; Data Deletion</title>
   <style>
+    :root {
+      --ocean-950: #082f49;
+      --ocean-900: #0c4a6e;
+      --ocean-700: #0369a1;
+      --ocean-50: #f0f9ff;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-500: #64748b;
+      --slate-200: #e2e8f0;
+      --slate-50: #f8fafc;
+    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-      background: #f8fafc;
-      color: #334155;
+      background: var(--slate-50);
+      color: var(--slate-700);
       line-height: 1.75;
     }
     header {
-      background: linear-gradient(135deg, #082f49, #0c4a6e, #0369a1);
+      background: linear-gradient(135deg, var(--ocean-950), var(--ocean-900), var(--ocean-700));
       color: #fff;
-      padding: 36px 20px;
+      padding: 38px 20px;
       text-align: center;
     }
-    header h1 { margin: 0 0 6px; font-size: 26px; }
+    header h1 { margin: 0 0 6px; font-size: 27px; letter-spacing: -0.02em; }
     header p { margin: 0; opacity: 0.88; font-size: 14px; }
+    .lang-switch {
+      display: inline-flex;
+      margin-top: 18px;
+      background: rgba(255,255,255,0.14);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-switch button, .lang-switch a {
+      border: 0;
+      background: transparent;
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .lang-switch button.active, .lang-switch a.active {
+      background: #fff;
+      color: var(--ocean-900);
+    }
     main {
       max-width: 780px;
       margin: -18px auto 48px;
       background: #fff;
-      border: 1px solid #e2e8f0;
+      border: 1px solid var(--slate-200);
       border-radius: 16px;
-      padding: 30px 26px;
-      box-shadow: 0 8px 30px rgba(8,47,73,0.06);
+      padding: 30px 28px;
+      box-shadow: 0 8px 30px rgba(8, 47, 73, 0.06);
     }
-    h2 { color: #0c4a6e; font-size: 18px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; margin-top: 24px; }
+    h2 {
+      color: var(--ocean-900);
+      font-size: 18px;
+      border-bottom: 1px solid var(--slate-200);
+      padding-bottom: 6px;
+      margin: 26px 0 12px;
+    }
     .box {
-      background: #f0f9ff;
+      background: var(--ocean-50);
       border: 1px solid #bae6fd;
       border-radius: 12px;
       padding: 14px 18px;
       margin: 14px 0;
     }
-    .placeholder {
-      background: #fffbeb;
-      border: 1px dashed #d97706;
-      color: #92400e;
-      padding: 1px 6px;
+    a { color: var(--ocean-700); }
+    code {
+      background: #f1f5f9;
       border-radius: 4px;
-      font-weight: 600;
+      padding: 1px 5px;
+      color: var(--slate-900);
     }
-    hr { border: 0; border-top: 2px solid #e2e8f0; margin: 36px 0; }
-    @media (max-width: 600px) { main { margin: 0 12px 32px; padding: 20px 16px; } }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .hidden { display: none; }
+    footer { text-align: center; padding: 0 20px 36px; color: var(--slate-500); font-size: 13px; }
+    footer a { margin: 0 6px; }
+    @media (max-width: 600px) {
+      main { margin: 0 12px 32px; padding: 20px 16px; }
+      header h1 { font-size: 23px; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>FinCast 账号与数据删除</h1>
-    <p>Account &amp; Data Deletion · Package: com.fishingai.fishingai_app</p>
+    <h1>FinCast 账号与数据删除 / Account &amp; Data Deletion</h1>
+    <p>Package ID: com.fishingai.fishingai_app</p>
+    <div class="lang-switch" role="tablist" aria-label="Language switch">
+      <button id="btn-zh" class="active" onclick="setLang('zh')">简体中文</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
   </header>
 
   <main>
-    <h2>中文说明</h2>
-    <p>如果您希望永久删除在 <strong>FinCast</strong> 创建的账号及关联个人数据，可通过以下任一方式提交申请：</p>
-    <div class="box">
-      <strong>方式一：邮件申请（人工核验删除）</strong><br/>
-      请使用您注册 FinCast 时的电子邮箱发送邮件至：<span class="placeholder">gary.w.white0220@gmail.com</span><br/>
-      邮件主题请填写：<code>FinCast 账号删除申请 - [您的用户名]</code><br/>
-      我们将在收到邮件并核实身份后 <strong>15 个工作日内</strong> 完成删除并邮件回复确认。
-    </div>
-    <p><strong>将被永久删除的数据：</strong></p>
-    <ul>
-      <li>账户基本资料（用户名、注册邮箱、密码哈希）；</li>
-      <li>您的个人私有收藏钓点、查询历史记录；</li>
-      <li>您的渔获战报记录与钓组评分记录；</li>
-      <li>您上传且仅属于个人的钓组图片与私有钓组指南。</li>
-    </ul>
-    <p><strong>可能保留的匿名或非个人数据：</strong></p>
-    <ul>
-      <li>出于安全审计与法定合规要求，去标识化的系统运行日志可能按最短必要期限保留（最长不超过 90 天）；</li>
-      <li>已发布的公开钓点/公开钓组若未在申请中要求一并下架，将进行作者匿名化处理或根据您的要求彻底删除。</li>
-    </ul>
-    <p><strong>本地缓存清理：</strong>您也可随时在 App 内点击「我 → 离线模式 → 清除离线缓存」清除手机本地保存的预报缓存。</p>
-    <p><strong>订阅说明：</strong>删除账号不会自动取消 Google Play 订阅。请先在 Google Play「付款和订阅 → 订阅」中取消；Google Play 与 RevenueCat 为验证购买和处理退款所保留的交易记录，受其各自隐私政策与法定义务约束。</p>
+    <section id="content-zh">
+      <h2>删除您的 FinCast 账号与数据</h2>
+      <p>如果您希望永久删除在 <strong>FinCast</strong> 创建的账号及关联个人数据，可通过以下任一方式提交申请：</p>
 
-    <hr/>
+      <div class="box">
+        <strong>方式一：应用内注销（立即生效）</strong><br/>
+        打开 FinCast，点击底部左侧「我」标签页，选择「注销账号」，输入当前密码并确认「确认注销」。账号及关联个人数据将立即永久删除。
+      </div>
 
-    <h2>English Instructions</h2>
-    <p>If you want to permanently delete your <strong>FinCast</strong> account and associated personal data, please submit a request using the method below:</p>
-    <div class="box">
-      <strong>Email Deletion Request</strong><br/>
-      Send an email from the address registered to your FinCast account to: <span class="placeholder">gary.w.white0220@gmail.com</span><br/>
-      Subject: <code>FinCast Account Deletion Request - [Your Username]</code><br/>
-      We will verify your identity and complete the deletion within <strong>15 business days</strong>, then send you a confirmation email.
-    </div>
-    <p><strong>Data that will be permanently deleted:</strong></p>
-    <ul>
-      <li>Account profile (username, registered email, password hash);</li>
-      <li>Private saved spots and forecast query history;</li>
-      <li>Catch log records and rig ratings;</li>
-      <li>Private rig guides and uploaded rig images owned solely by your account.</li>
-    </ul>
-    <p><strong>Data retention exceptions:</strong></p>
-    <ul>
-      <li>Anonymized server security logs may be retained for up to 90 days solely for security auditing and legal compliance;</li>
-      <li>Public spots or rig guides you contributed will be anonymized or removed upon request.</li>
-    </ul>
-    <p><strong>Local cache:</strong> You can clear locally cached offline forecasts anytime inside the App via <em>Profile → Offline Mode → Clear Offline Cache</em>.</p>
-    <p><strong>Subscriptions:</strong> Deleting your account does not automatically cancel a Google Play subscription. Cancel it first in Google Play under <em>Payments &amp; subscriptions → Subscriptions</em>. Transaction records retained by Google Play and RevenueCat for purchase validation and refunds remain subject to their respective privacy policies and legal obligations.</p>
+      <div class="box">
+        <strong>方式二：邮件申请（人工核验处理）</strong><br/>
+        请使用您注册 FinCast 时的电子邮箱发送邮件至：<strong>gary.w.white0220@gmail.com</strong><br/>
+        邮件主题请填写：<code>FinCast 账号删除申请 - [您的用户名]</code><br/>
+        我们将在收到邮件并核实身份后 <strong>15 个工作日内</strong> 完成删除并邮件回复确认。
+      </div>
+
+      <h2>将被永久删除的数据</h2>
+      <ul>
+        <li>账户基本资料（用户名、注册邮箱、密码哈希）；</li>
+        <li>您创建的个人私有与公开收藏钓点、查询历史记录；</li>
+        <li>您的渔获战报记录、钓组评分记录；</li>
+        <li>您创建的公开与私有钓组指南，以及仅属于您账号的上传图片。</li>
+      </ul>
+
+      <h2>数据保留例外</h2>
+      <ul>
+        <li>出于安全审计与法定合规要求，去标识化的服务器安全日志可能按最短必要期限保留（最长不超过 90 天）；</li>
+        <li>Google Play 与 RevenueCat 为验证购买、恢复购买及处理退款所保留的交易记录，受其各自隐私政策与法定义务约束。</li>
+      </ul>
+
+      <h2>仅删除部分数据（无需注销账号）</h2>
+      <p>您可在应用内删除自己创建的收藏钓点、渔获记录与钓组指南；在「我 → 离线模式」中选择「清除离线缓存」，可清除设备本地保存的预报、钓点与钓组缓存。</p>
+
+      <h2>订阅与交易说明</h2>
+      <p>删除账号不会自动取消 Google Play 订阅。请先在 Google Play「付款和订阅 → 订阅」中取消。Google Play 与 RevenueCat 为验证购买、恢复购买和处理退款所保留的交易记录，受其各自隐私政策与法定义务约束。</p>
+
+      <p><a href="privacy_policy.html">查看 FinCast 隐私政策</a></p>
+    </section>
+
+    <section id="content-en" class="hidden">
+      <h2>Delete Your FinCast Account &amp; Data</h2>
+      <p>If you want to permanently delete your <strong>FinCast</strong> account and associated personal data, you can use either method below:</p>
+
+      <div class="box">
+        <strong>Method 1: In-App Deletion (effective immediately)</strong><br/>
+        Open FinCast, tap the <strong>Profile</strong> tab at the bottom-left, choose <strong>Delete Account</strong>, enter your current password, and confirm <strong>Delete Account</strong>. Your account and associated personal data will be permanently deleted immediately.
+      </div>
+
+      <div class="box">
+        <strong>Method 2: Email Deletion Request (manual verification)</strong><br/>
+        Send an email from the address registered to your FinCast account to: <strong>gary.w.white0220@gmail.com</strong><br/>
+        Subject: <code>FinCast Account Deletion Request - [Your Username]</code><br/>
+        We will verify your identity and complete the deletion within <strong>15 business days</strong>, then send you a confirmation email.
+      </div>
+
+      <h2>Data That Will Be Permanently Deleted</h2>
+      <ul>
+        <li>Account profile (username, registered email, password hash);</li>
+        <li>Your private and public saved spots and forecast query history;</li>
+        <li>Your catch log records and rig ratings;</li>
+        <li>Your public and private rig guides and uploaded images owned solely by your account.</li>
+      </ul>
+
+      <h2>Data Retention Exceptions</h2>
+      <ul>
+        <li>Anonymized server security logs may be retained for up to 90 days solely for security auditing and legal compliance;</li>
+        <li>Transaction records retained by Google Play and RevenueCat for purchase validation, restoration, and refunds remain subject to their respective privacy policies and legal obligations.</li>
+      </ul>
+
+      <h2>Delete Only Some Data (Without Deleting Your Account)</h2>
+      <p>You can delete individual spots, catch logs, and rig guides directly inside the App. To clear locally cached forecasts, spots, and rig guides stored on your device, go to <strong>Profile → Offline Mode → Clear Offline Cache</strong>.</p>
+
+      <h2>Subscriptions &amp; Purchases</h2>
+      <p>Deleting your account does not automatically cancel a Google Play subscription. Cancel it first in Google Play under <strong>Payments &amp; subscriptions → Subscriptions</strong>. Transaction records retained by Google Play and RevenueCat for purchase validation, restoration, and refunds remain subject to their respective privacy policies and legal obligations.</p>
+
+      <p><a href="privacy_policy_en.html">View our Privacy Policy</a></p>
+    </section>
   </main>
+
+  <footer>
+    &copy; 2026 FinCast. All rights reserved. ·
+    <a href="privacy_policy.html">隐私政策</a> ·
+    <a href="privacy_policy_en.html">Privacy Policy</a> ·
+    <a href="account_deletion_en.html">English Version</a>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-zh').classList.toggle('hidden', lang !== 'zh');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
 </body>
 </html>
