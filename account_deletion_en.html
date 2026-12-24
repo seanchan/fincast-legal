@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinCast Account &amp; Data Deletion</title>
+  <style>
+    :root {
+      --ocean-950: #082f49;
+      --ocean-900: #0c4a6e;
+      --ocean-700: #0369a1;
+      --ocean-50: #f0f9ff;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-500: #64748b;
+      --slate-200: #e2e8f0;
+      --slate-50: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--slate-50);
+      color: var(--slate-700);
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(135deg, var(--ocean-950), var(--ocean-900), var(--ocean-700));
+      color: #fff;
+      padding: 38px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 27px; letter-spacing: -0.02em; }
+    header p { margin: 0; opacity: 0.88; font-size: 14px; }
+    .lang-switch {
+      display: inline-flex;
+      margin-top: 18px;
+      background: rgba(255,255,255,0.14);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-switch button, .lang-switch a {
+      border: 0;
+      background: transparent;
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .lang-switch button.active, .lang-switch a.active {
+      background: #fff;
+      color: var(--ocean-900);
+    }
+    main {
+      max-width: 780px;
+      margin: -18px auto 48px;
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 16px;
+      padding: 30px 28px;
+      box-shadow: 0 8px 30px rgba(8, 47, 73, 0.06);
+    }
+    h2 {
+      color: var(--ocean-900);
+      font-size: 18px;
+      border-bottom: 1px solid var(--slate-200);
+      padding-bottom: 6px;
+      margin: 26px 0 12px;
+    }
+    .box {
+      background: var(--ocean-50);
+      border: 1px solid #bae6fd;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    a { color: var(--ocean-700); }
+    code {
+      background: #f1f5f9;
+      border-radius: 4px;
+      padding: 1px 5px;
+      color: var(--slate-900);
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .hidden { display: none; }
+    footer { text-align: center; padding: 0 20px 36px; color: var(--slate-500); font-size: 13px; }
+    footer a { margin: 0 6px; }
+    @media (max-width: 600px) {
+      main { margin: 0 12px 32px; padding: 20px 16px; }
+      header h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FinCast Account &amp; Data Deletion</h1>
+    <p>Package ID: com.fishingai.fishingai_app</p>
+    <div class="lang-switch" aria-label="Language switch">
+      <a href="account_deletion.html">简体中文</a>
+      <a class="active" href="account_deletion_en.html">English</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="content-en">
+<h2>Delete Your FinCast Account &amp; Data</h2>
+      <p>If you want to permanently delete your <strong>FinCast</strong> account and associated personal data, you can use either method below:</p>
+
+      <div class="box">
+        <strong>Method 1: In-App Deletion (effective immediately)</strong><br/>
+        Open FinCast, tap the <strong>Profile</strong> tab at the bottom-left, choose <strong>Delete Account</strong>, enter your current password, and confirm <strong>Delete Account</strong>. Your account and associated personal data will be permanently deleted immediately.
+      </div>
+
+      <div class="box">
+        <strong>Method 2: Email Deletion Request (manual verification)</strong><br/>
+        Send an email from the address registered to your FinCast account to: <strong>gary.w.white0220@gmail.com</strong><br/>
+        Subject: <code>FinCast Account Deletion Request - [Your Username]</code><br/>
+        We will verify your identity and complete the deletion within <strong>15 business days</strong>, then send you a confirmation email.
+      </div>
+
+      <h2>Data That Will Be Permanently Deleted</h2>
+      <ul>
+        <li>Account profile (username, registered email, password hash);</li>
+        <li>Your private and public saved spots and forecast query history;</li>
+        <li>Your catch log records and rig ratings;</li>
+        <li>Your public and private rig guides and uploaded images owned solely by your account.</li>
+      </ul>
+
+      <h2>Data Retention Exceptions</h2>
+      <ul>
+        <li>Anonymized server security logs may be retained for up to 90 days solely for security auditing and legal compliance;</li>
+        <li>Transaction records retained by Google Play and RevenueCat for purchase validation, restoration, and refunds remain subject to their respective privacy policies and legal obligations.</li>
+      </ul>
+
+      <h2>Delete Only Some Data (Without Deleting Your Account)</h2>
+      <p>You can delete individual spots, catch logs, and rig guides directly inside the App. To clear locally cached forecasts, spots, and rig guides stored on your device, go to <strong>Profile → Offline Mode → Clear Offline Cache</strong>.</p>
+
+      <h2>Subscriptions &amp; Purchases</h2>
+      <p>Deleting your account does not automatically cancel a Google Play subscription. Cancel it first in Google Play under <strong>Payments &amp; subscriptions → Subscriptions</strong>. Transaction records retained by Google Play and RevenueCat for purchase validation, restoration, and refunds remain subject to their respective privacy policies and legal obligations.</p>
+
+      <p><a href="privacy_policy_en.html">View our Privacy Policy</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 FinCast. All rights reserved. ·
+    <a href="privacy_policy_en.html">Privacy Policy</a> ·
+    <a href="account_deletion_en.html">Account &amp; Data Deletion</a> ·
+    <a href="account_deletion.html">中文版</a>
+  </footer>
+</body>
+</html>
